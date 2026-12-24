@@ -1,0 +1,10 @@
+wazuh-install-files.tar
+*passwords*
+*.key
+*.pem
+*.crt
+*.log
+*.vhdx
+*.bak
+.DS_Store
+Thumbs.db
